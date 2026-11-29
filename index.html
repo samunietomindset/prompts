@@ -57,6 +57,10 @@ a{color:inherit}
 .includes li{list-style:none;display:flex;gap:8px;margin:6px 0}
 .includes li:before{content:"✓";color:#2a8a4f;font-weight:800}
 .methods{display:grid;gap:10px;margin-top:14px}
+.steps{margin:14px 0 14px 20px;font-size:14px;color:#3a3326}
+.steps li{margin:7px 0;padding-left:2px}
+.steps b{color:#15120c}
+.pay-body .m.main{margin-top:4px}
 .m{display:flex;align-items:center;gap:12px;width:100%;border:1.5px solid #ded4bf;background:#fff;border-radius:12px;padding:13px 14px;font:inherit;font-weight:700;font-size:15px;color:#15120c;text-decoration:none;cursor:pointer;text-align:left}
 .m:hover{border-color:var(--gold-dark)}
 .m .ic{width:36px;height:36px;border-radius:9px;display:grid;place-items:center;flex:none;font-size:13px;font-weight:800;color:#fff}
@@ -219,38 +223,25 @@ footer p{margin:8px 0}
           <li>🎁 Regalo: EDEN Semilla, la primera versión de EDEN</li>
           <li>Grupo privado de WhatsApp</li>
         </ul>
-        <div class="methods">
-          <a class="m main" href="https://www.skool.com/tu-contenido-ugc-con-ia-por-1-4628/classroom/e60445f9" target="_blank" rel="noopener" data-pay="card">
-            <span class="ic card">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19"/></svg>
-            </span>
-            <span class="t">Pagar con tarjeta en Skool<small>Visa o Mastercard de cualquier país · acceso inmediato</small></span>
-            <span class="go">›</span>
-          </a>
-          <a class="m" href="https://www.paypal.me/samwinner07/7USD" target="_blank" rel="noopener" data-pay="paypal">
-            <span class="ic pp">PP</span>
-            <span class="t">Pagar con PayPal<small>Saldo PayPal o tarjeta vinculada</small></span>
-            <span class="go">›</span>
-          </a>
-          <button class="m" type="button" id="bnBtn" aria-expanded="false" aria-controls="bnBox">
-            <span class="ic bn">₿</span>
-            <span class="t">Pagar con Binance<small>7 USDT por Binance Pay</small></span>
-            <span class="go">›</span>
-          </button>
-        </div>
-        <div class="binance" id="bnBox">
-          Envía <b>7 USDT</b> por <b>Binance Pay</b> a este Pay ID:
-          <div class="row"><code id="bnId">1147767208</code><button class="copy" type="button" data-copy="1147767208">Copiar</button></div>
-          Guarda la captura del pago: te la pediremos para darte el acceso.
-        </div>
-        <div class="req"><b>Con tarjeta:</b> entras a nuestra comunidad en Skool (gratis) y en <b>Cursos</b> compras la «Entrada» de 7 USD. Ahí mismo tienes el grupo de WhatsApp, tu regalo y su guía. Para usar el regalo solo necesitas una cuenta de <b>Claude</b>.</div>
-        <button class="done" type="button" data-open-thanks>Pagué con PayPal o Binance</button>
+        <ol class="steps">
+          <li><b>Únete gratis</b> a la comunidad en Skool (solo creas tu cuenta).</li>
+          <li>En la pestaña <b>Cursos</b> abre «Entrada · De alumno a productor» y págala: <b>7 USD</b>, pago único con tarjeta.</li>
+          <li><b>Listo:</b> ahí mismo tienes el grupo privado, el aviso del live y EDEN Semilla con su guía.</li>
+        </ol>
+        <a class="m main" href="https://www.skool.com/tu-contenido-ugc-con-ia-por-1-4628/classroom/e60445f9" target="_blank" rel="noopener" data-pay="card">
+          <span class="ic card">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19"/></svg>
+          </span>
+          <span class="t">Quiero mi entrada<small>Te llevamos a Skool · Visa o Mastercard de cualquier país</small></span>
+          <span class="go">›</span>
+        </a>
+        <div class="req">Si al unirte tu solicitud queda <b>pendiente</b>, la aprobamos en pocas horas. Para usar tu regalo solo necesitas una cuenta de <b>Claude</b>.</div>
       </div>
-      <div class="chips"><span>VISA</span><span>MASTERCARD</span><span>PAYPAL</span><span>BINANCE</span><span>USDT</span></div>
+      <div class="chips"><span>VISA</span><span>MASTERCARD</span><span>PAGO SEGURO EN SKOOL</span></div>
     </section>
 
     <section class="trust" aria-label="Garantías">
-      <div class="tr"><span class="i"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span><div><b>Privacidad</b><small>El pago lo procesan Skool, PayPal o Binance. No guardamos tus datos.</small></div></div>
+      <div class="tr"><span class="i"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span><div><b>Privacidad</b><small>El pago lo procesa Skool. No guardamos tus datos.</small></div></div>
       <div class="tr"><span class="i"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5 9-10"/></svg></span><div><b>Acceso inmediato</b><small>Al pagar en Skool se abre tu acceso al grupo y a tu regalo.</small></div></div>
       <div class="tr"><span class="i"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 7h16M4 12h10M4 17h7"/></svg></span><div><b>Probada con IA real</b><small>Es el sistema con el que producimos para marcas reales.</small></div></div>
       <div class="tr"><span class="i"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.8A8 8 0 1 1 21 12z"/></svg></span><div><b>Soporte humano</b><small>Te ayudamos por WhatsApp con tu entrada y tu regalo.</small></div></div>
@@ -390,27 +381,10 @@ footer p{margin:8px 0}
       <details><summary>¿Necesito experiencia con IA?</summary><p>No. Justamente EDEN existe para que no tengas que saberlo todo ni hacerlo todo a mano.</p></details>
       <details><summary>¿Qué necesito para verla?</summary><p>Solo conexión a internet: es en vivo por YouTube. Para usar tu regalo necesitas una cuenta de Claude (sirve la gratis), y en Skool tienes la guía para instalarlo en 5 minutos.</p></details>
       <details><summary>¿Y si no puedo verla a esa hora?</summary><p>Tu regalo es tuyo desde que pagas, y los avisos y recursos llegan al grupo de WhatsApp y a Skool.</p></details>
-      <details><summary>¿Cómo recibo mi entrada y mi regalo?</summary><p>Con tarjeta pagas dentro de Skool y en ese momento se abre la «Entrada»: el enlace del grupo de WhatsApp, la descarga de EDEN Semilla y su guía paso a paso. Si pagaste por PayPal o Binance, mándanos la captura por WhatsApp y te damos el acceso a mano.</p></details>
+      <details><summary>¿Cómo recibo mi entrada y mi regalo?</summary><p>Te unes gratis a la comunidad en Skool, abres la «Entrada» en la pestaña Cursos y la pagas con tarjeta. En ese momento se abre todo: el grupo privado, el aviso del live y la descarga de EDEN Semilla con su guía paso a paso.</p></details>
     </section>
   </div>
 </main>
-
-<!-- Gracias -->
-<div class="thanks" id="gracias" role="dialog" aria-modal="true" aria-labelledby="gTitle">
-  <div class="box">
-    <div class="kicker">Ya casi</div>
-    <h2 id="gTitle">Bienvenido a <span>Nieto´s LAB</span></h2>
-    <p>Si pagaste por PayPal o Binance, te damos el acceso a mano:</p>
-    <ol>
-      <li>Envíanos la captura del pago por WhatsApp.</li>
-      <li>Te respondemos con tu acceso al grupo privado y a tu regalo, EDEN Semilla.</li>
-      <li>¿Pagaste con tarjeta? Tu acceso está en Skool, en Cursos › «Entrada».</li>
-    </ol>
-    <a class="wa" href="https://wa.me/573197568926?text=Hola%2C%20ya%20pagu%C3%A9%20mi%20entrada%20a%20la%20presentaci%C3%B3n%20de%20EDEN%20(7%20USD).%20Aqu%C3%AD%20va%20mi%20captura%20del%20pago." target="_blank" rel="noopener">Enviar captura del pago</a>
-    <a class="wa alt" href="https://www.skool.com/tu-contenido-ugc-con-ia-por-1-4628/classroom/e60445f9" target="_blank" rel="noopener">Ir a mi entrada en Skool</a>
-    <button class="close" type="button" data-close-thanks>Volver a la página</button>
-  </div>
-</div>
 
 <footer>
   <div class="wrap">
@@ -437,33 +411,6 @@ footer p{margin:8px 0}
   }
   tick(); setInterval(tick, 1000);
 
-  // Binance
-  var bnBtn = document.getElementById('bnBtn'), bnBox = document.getElementById('bnBox');
-  bnBtn.addEventListener('click', function(){
-    var open = bnBox.classList.toggle('open');
-    bnBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-  });
-
-  // Copiar
-  var toast = document.getElementById('toast');
-  function show(msg){ toast.textContent = msg; toast.classList.add('on'); setTimeout(function(){ toast.classList.remove('on'); }, 1600); }
-  document.querySelectorAll('[data-copy]').forEach(function(b){
-    b.addEventListener('click', function(){
-      var v = b.getAttribute('data-copy');
-      try {
-        navigator.clipboard.writeText(v).then(function(){ show('Pay ID copiado'); }, function(){ show('Copia el número: ' + v); });
-      } catch(e){ show('Copia el número: ' + v); }
-    });
-  });
-
-  // Gracias (se abre con «Pagué con PayPal o Binance» o con #gracias)
-  var thanks = document.getElementById('gracias');
-  function openThanks(){ thanks.classList.add('on'); }
-  function closeThanks(){ thanks.classList.remove('on'); if (location.hash === '#gracias') { history.replaceState(null, '', location.pathname + location.search); } }
-  document.querySelectorAll('[data-open-thanks]').forEach(function(b){ b.addEventListener('click', openThanks); });
-  document.querySelectorAll('[data-close-thanks]').forEach(function(b){ b.addEventListener('click', closeThanks); });
-  function checkHash(){ if (location.hash === '#gracias') openThanks(); }
-  window.addEventListener('hashchange', checkHash); checkHash();
 })();
 </script>
 </body>
